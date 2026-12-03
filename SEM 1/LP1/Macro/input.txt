@@ -1,0 +1,2 @@
+1) When empty end point changed abruptly everything crashes
+2) While adding pages tree of endpoints should be maintained

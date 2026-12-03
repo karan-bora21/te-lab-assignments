@@ -1,0 +1,42 @@
+{
+  "mobile": [
+    {
+      "question": "tell me about mobile",
+      "answer": "Hey there!!"
+    },
+    {
+      "question": "give some information about mobile",
+      "answer": "Hey there!!"
+    },
+    {
+      "question": "What is the price?",
+      "answer": "2000 rupees"
+    },
+    {
+      "question": "what are the dimensions",
+      "answer": "Height: 15cm, Width: 13cm"
+    }
+  ],
+  "refrigerator": [
+    {
+      "question": "Hello",
+      "answer": "Hey there!!"
+    },
+    {
+      "question": "What is the price?",
+      "answer": "2000 rupees"
+    },
+    {
+      "question": "What are the dimensions?",
+      "answer": "Height: 2 meters, Width: 1 meters"
+    },
+    {
+      "question": "tell me about refrigerator",
+      "answer": "Our refrigerator is the best one you can get"
+    },
+    {
+      "question": "give me some more information",
+      "answer": "It is of LG company"
+    }
+  ]
+}
